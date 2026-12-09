@@ -1,20 +1,20 @@
 {
-  "name": "dnstwist",
-  "package": "dnstwist",
-  "version": "1.0.0",
-  "title": "مكتبة dnstwist — مكتبة dnstwist للغة APL للغة APL",
-  "description": "مكتبة dnstwist للغة APL. كلمات عربية للغة APL تلف حزمة dnstwist.",
-  "entry": "dnstwist_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dnstwist"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dnstwist"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dnstwist"
+ "name": "dnstwist",
+ "package": "dnstwist",
+ "version": "1.0.0",
+ "title": "مكتبة dnstwist للغة APL",
+ "description": "مكتبة dnstwist للغة APL. كلمات عربية للغة APL تلف حزمة dnstwist.",
+ "entry": "dnstwist_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dnstwist"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dnstwist"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dnstwist"
 }
